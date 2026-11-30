@@ -23,7 +23,7 @@ azure = [
   "azure-mgmt-resourcegraph>=8.0,<9",
 ]
 kubernetes = ["kubernetes>=37.0.1,<38"]
-metrics = ["httpx>=0.28.1,<0.29"]
+metrics = ["httpx>=0.28.1,<0.30"]
 dev = [
   "build>=1.2,<2",
   "packaging>=24,<27",
